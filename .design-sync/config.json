@@ -1,0 +1,7 @@
+{
+  "shape": "storybook",
+  "storybookConfigDir": ".storybook",
+  "pkg": "@harrisfarm/handheld-ui-system",
+  "description": "Design system for Harris Farm handheld retail applications (Zebra TC501)",
+  "readmeHeader": ".design-sync/conventions.md"
+}

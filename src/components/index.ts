@@ -35,3 +35,16 @@ export {
   type CategoryMenuProps,
   type ActionMenuProps,
 } from './Menu';
+export {
+  HeaderApp,
+  SyncStatusIndicator,
+  SideMenu,
+  type HeaderAppProps,
+  type SideMenuProps,
+  type SyncStatus,
+} from './Header';
+export {
+  SettingsPage,
+  type DeviceSettings,
+  type SettingsPageProps,
+} from './Settings';

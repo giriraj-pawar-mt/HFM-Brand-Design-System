@@ -2,6 +2,19 @@
   "shape": "storybook",
   "storybookConfigDir": ".storybook",
   "pkg": "@harrisfarm/handheld-ui-system",
-  "description": "Design system for Harris Farm handheld retail applications (Zebra TC501)",
-  "readmeHeader": ".design-sync/conventions.md"
+  "readmeHeader": ".design-sync/conventions.md",
+  "projectId": "6a296287-fa1e-4f88-b706-3ea07128ae35",
+  "titleMap": {
+    "Header&Navigation": "HeaderApp"
+  },
+  "overrides": {
+    "HeaderApp": {
+      "cardMode": "single",
+      "primaryStory": "FullAppExample"
+    },
+    "Toast": {
+      "cardMode": "single",
+      "primaryStory": "ToastContainerExample"
+    }
+  }
 }

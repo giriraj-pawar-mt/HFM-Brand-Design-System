@@ -39,3 +39,8 @@ Thumbs.db
 .design-sync/NOTES.md
 .design-sync/.sync-diff.json
 ds-bundle/
+.design-sync/sb-reference/
+.design-sync/learnings/
+.design-sync/.cache/
+.design-sync/node_modules
+.ds-sync/

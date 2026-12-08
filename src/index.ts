@@ -1,7 +1,5 @@
 // Export all components
-export * from './components/Button';
-export * from './components/Card';
-export * from './components/Layout';
+export * from './components';
 
 // Export tokens and styles
 export * from './tokens';

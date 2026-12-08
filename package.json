@@ -11,7 +11,7 @@
     "src"
   ],
   "scripts": {
-    "build": "esbuild src/index.ts --bundle --outfile=dist/index.js --platform=browser --format=esm --loader:.svg=text && tsc --emitDeclarationOnly",
+    "build": "esbuild src/index.ts --bundle --outfile=dist/index.js --platform=browser --format=esm --loader:.svg=text --external:react --external:react-dom && tsc --emitDeclarationOnly",
     "watch": "esbuild src/index.ts --bundle --outfile=dist/index.js --platform=browser --format=esm --watch",
     "storybook": "storybook dev -p 6006",
     "build-storybook": "storybook build",
